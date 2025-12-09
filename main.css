@@ -1,0 +1,86 @@
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #e3eff8;  
+    color: #222222;
+}
+
+/* Article container */
+.page-wrapper {
+    max-width: 760px;      
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #ffffff;
+}
+
+/* Headline + byline */
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    font-size: 36px;       
+    margin: 0 0 10px 0;
+}
+
+.byline {
+    font-size: 17px;
+    color: #555555;
+}
+
+
+.lead-photo {
+    max-width: 640px;      
+    margin: 0 auto 20px;   
+}
+
+.lead-photo img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.photo-caption {
+    font-size: 13px;
+    color: #555555;
+    margin-top: 5px;
+}
+
+.photo-caption .credit {
+    font-style: italic;
+}
+
+/* Story text */
+.story p {
+    font-size: 16px;
+    margin-bottom: 14px;
+}
+
+
+.chart {
+    width: 90%;                
+    max-width: 640px;     
+    margin: 24px auto;         
+    padding: 12px;             
+    border: 3px solid #444444; 
+    background-color: #fafafa; 
+}
+
+.chart iframe {
+    display: block;
+    width: 100%;           
+}
+
+
+@media (max-width: 600px) {
+    .header h1 {
+        font-size: 34px;
+    }
+
+    .story p {
+        font-size: 15px;
+    }
+}
